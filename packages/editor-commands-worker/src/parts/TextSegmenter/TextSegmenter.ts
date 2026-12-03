@@ -3,7 +3,6 @@ export const supported = () => {
 }
 
 export const create = () => {
-  // @ts-ignore
   const segmenter = new Intl.Segmenter()
   return {
     at(line: string, index: number) {
