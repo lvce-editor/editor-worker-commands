@@ -4,7 +4,7 @@
   "description": "Web Worker for the editor commands in Lvce Editor",
   "repository": {
     "type": "git",
-    "url": "git@github.com:lvce-editor/editor-commands-worker.git"
+    "url": "git+https://github.com/lvce-editor/editor-worker-commands.git"
   },
   "license": "MIT",
   "author": "Lvce Editor",
